@@ -2,7 +2,7 @@
 
 **Track:** 3 — Build with Subnets
 **Repo:** https://github.com/Sobarkemat/subnet-diligence-agent
-**Demo video:** `demo/subnet-diligence-demo.mp4` in the repo (48s)
+**Demo video:** `demo/subnet-diligence-demo.mp4` in the repo (48s, English voice narration)
 **Pitch deck:** `demo/pitch-deck.pdf` in the repo
 
 ## Project name
